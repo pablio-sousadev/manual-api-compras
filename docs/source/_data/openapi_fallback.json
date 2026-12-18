@@ -6365,6 +6365,17 @@
                 "type": "string"
               }
             }
+          },
+          {
+            "name": "tipoAnalise",
+            "in": "query",
+            "description": "Tipo de análise opcional. Valores aceitos: 300 ou 400. Padrão: 300.",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "example": 300
           }
         ],
         "responses": {
@@ -6406,6 +6417,17 @@
                 "type": "string"
               }
             }
+          },
+          {
+            "name": "tipoAnalise",
+            "in": "query",
+            "description": "Tipo de análise opcional. Valores aceitos: 300 ou 400. Padrão: 300.",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "example": 300
           }
         ],
         "responses": {
@@ -6440,22 +6462,33 @@
           {
             "name": "dataInicioIntervalo",
             "in": "query",
-            "description": "DD/MM/YYYY HH:MM:SS",
+            "description": "Início inclusivo do intervalo de consulta pela data de inclusão do aviso (dataInclusao). Informe a data e a hora em UTC (UTC+00:00), no formato: dd/MM/yyyy HH:mm:ss",
             "required": true,
             "schema": {
-              "type": "string",
-              "description": "DD/MM/YYYY HH:MM:SS"
-            }
+              "type": "string"
+            },
+            "example": "01/12/2026 00:00:00"
           },
           {
             "name": "dataFimIntervalo",
             "in": "query",
-            "description": "DD/MM/YYYY HH:MM:SS",
+            "description": "Fim inclusivo do intervalo de consulta pela data de inclusão do aviso (dataInclusao). Informe a data e a hora em UTC (UTC+00:00), no formato dd/MM/yyyy HH:mm:ss",
             "required": true,
             "schema": {
-              "type": "string",
-              "description": "DD/MM/YYYY HH:MM:SS"
-            }
+              "type": "string"
+            },
+            "example": "01/12/2026 00:00:00"
+          },
+          {
+            "name": "tipoAnalise",
+            "in": "query",
+            "description": "Tipo de análise opcional. Valores aceitos: 300 ou 400. Padrão: 300.",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "example": 300
           }
         ],
         "responses": {
