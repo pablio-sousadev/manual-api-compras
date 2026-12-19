@@ -463,6 +463,202 @@ curl -X 'GET' \
 
 <a href="#">⬆️ Voltar ao topo</a>
 
+## 9.3. consultarInstrumentosCobranca
+
+Serviço para obter dados e consultar o endpoint consultarInstrumentosCobranca.
+
+**Endpoint:** `https://dadosabertos.compras.gov.br/modulo-contratos/3_consultarInstrumentosCobranca`  
+
+**Método HTTP:** <span class="badge-get">GET</span>
+
+**Exemplo de Requisição (cURL):**
+```bash
+curl -X 'GET' \
+  'https://dadosabertos.compras.gov.br/modulo-contratos/3_consultarInstrumentosCobranca' \
+  -H 'accept: */*'
+```
+
+**Parâmetros da Solicitação:**
+
+| Campo | Tipo | Obrigatório | Descrição |
+|---|---|---|---|
+| pagina | integer | <span class="badge-opt">⚪ Não</span> | Referente à paginação dos resultados. Permite ao usuário navegar entre as páginas de resultados. (Default: 1) |
+| tamanhoPagina | integer | <span class="badge-opt">⚪ Não</span> | Ajustar o tamanho de registros por página (limite máx. de 500 registros por página). (Default: 10) |
+| numeroControlePncpContrato | string | <span class="badge-req">🔴 Sim</span> | Número de controle único do contrato administrativo no PNCP |
+
+**Dados de Retorno:**
+
+| Campo | Tipo | Descrição |
+|---|---|---|
+| resultado | Texto/Número | Lista de registros retornados na página atual da consulta |
+| numeroControlePncpContrato | Texto/Número | Número de controle único do contrato administrativo no PNCP |
+| numeroContrato | Texto/Número | Número identificador do contrato administrativo firmado |
+| tipoListaFaturaId | Texto/Número | Informação referente a tipo lista fatura id |
+| tipoInstrumentoCobranca | Texto/Número | Informação referente a tipo instrumento cobranca |
+| justificativaFaturaId | Texto/Número | Informação referente a justificativa fatura id |
+| sfadraoId | Texto/Número | Informação referente a sfadrao id |
+| numero | Texto/Número | Número sequencial da licitação ou pregão no ano |
+| emissao | Texto/Número | Informação referente a emissao |
+| prazo | Texto/Número | Informação referente a prazo |
+| vencimento | Texto/Número | Informação referente a vencimento |
+| valor | Texto/Número | Informação referente a valor |
+| juros | Texto/Número | Informação referente a juros |
+| multa | Texto/Número | Informação referente a multa |
+| glosa | Texto/Número | Informação referente a glosa |
+| valorLiquido | Texto/Número | Informação referente a valor liquido |
+| processo | Texto/Número | Número do processo administrativo de contratação |
+| protocolo | Texto/Número | Informação referente a protocolo |
+| ateste | Texto/Número | Informação referente a ateste |
+| repactuacao | Texto/Número | Informação referente a repactuacao |
+| infComplementar | Texto/Número | Informação referente a inf complementar |
+| mesRef | Texto/Número | Informação referente a mes ref |
+| anoRef | Texto/Número | Informação referente a ano ref |
+| referencias | Texto/Número | Informação referente a referencias |
+| situacao | Texto/Número | Informação referente a situacao |
+| totalRegistros | Texto/Número | Total de registros encontrados |
+| totalPaginas | Texto/Número | Total de páginas disponíveis |
+| paginasRestantes | Texto/Número | Número de páginas restantes |
+
+**Exemplo de Retorno:**
+```json
+{
+  "resultado": [
+    {
+      "numeroControlePncpContrato": "string",
+      "numeroContrato": "00039/2023",
+      "tipoListaFaturaId": 0,
+      "tipoInstrumentoCobranca": "string",
+      "justificativaFaturaId": 0,
+      "sfadraoId": 0,
+      "numero": "string",
+      "emissao": "2026-03-27",
+      "prazo": "2026-03-27",
+      "vencimento": "2026-03-27",
+      "valor": 0,
+      "juros": 0,
+      "multa": 0,
+      "glosa": 0,
+      "valorLiquido": 0,
+      "processo": "string",
+      "protocolo": "2026-03-27",
+      "ateste": "2026-03-27",
+      "repactuacao": "string",
+      "infComplementar": "string",
+      "mesRef": 0,
+      "anoRef": 0,
+      "referencias": [
+        {
+          "mes": {},
+          "ano": {},
+          "valor": {}
+        }
+      ],
+      "situacao": "string"
+    }
+  ],
+  "totalRegistros": 0,
+  "totalPaginas": 0,
+  "paginasRestantes": 0
+}
+```
+
+<a href="#">⬆️ Voltar ao topo</a>
+
+## 9.4. consultarEmpenho
+
+Serviço para obter dados e consultar o endpoint consultarEmpenho.
+
+**Endpoint:** `https://dadosabertos.compras.gov.br/modulo-contratos/4_consultarEmpenho`  
+
+**Método HTTP:** <span class="badge-get">GET</span>
+
+**Exemplo de Requisição (cURL):**
+```bash
+curl -X 'GET' \
+  'https://dadosabertos.compras.gov.br/modulo-contratos/4_consultarEmpenho' \
+  -H 'accept: */*'
+```
+
+**Parâmetros da Solicitação:**
+
+| Campo | Tipo | Obrigatório | Descrição |
+|---|---|---|---|
+| pagina | integer | <span class="badge-opt">⚪ Não</span> | Referente à paginação dos resultados. Permite ao usuário navegar entre as páginas de resultados. (Default: 1) |
+| tamanhoPagina | integer | <span class="badge-opt">⚪ Não</span> | Ajustar o tamanho de registros por página (limite máx. de 500 registros por página). (Default: 10) |
+| numeroControlePncpContrato | string | <span class="badge-req">🔴 Sim</span> | Número de controle único do contrato administrativo no PNCP |
+
+**Dados de Retorno:**
+
+| Campo | Tipo | Descrição |
+|---|---|---|
+| resultado | Texto/Número | Lista de registros retornados na página atual da consulta |
+| dataEmissaoEmpenho | Texto/Número | Informação referente a data emissao empenho |
+| ugEmitenteEmpenho | Texto/Número | Informação referente a ug emitente empenho |
+| numeroEmpenho | Texto/Número | Informação referente a numero empenho |
+| cpfCnpjFornecedorEmpenho | Texto/Número | Informação referente a cpf cnpj fornecedor empenho |
+| nomeFornecedorEmpenho | Texto/Número | Informação referente a nome fornecedor empenho |
+| tipoEmpenho | Texto/Número | Informação referente a tipo empenho |
+| uasgCompra | Texto/Número | Informação referente a uasg compra |
+| modalidadeCompra | Texto/Número | Informação referente a modalidade compra |
+| numeroCompra | Texto/Número | Número sequencial da compra ou contratação no ano |
+| uasgBeneficiaria | Texto/Número | Informação referente a uasg beneficiaria |
+| numeroContrato | Texto/Número | Número identificador do contrato administrativo firmado |
+| numeroControlePncpContrato | Texto/Número | Número de controle único do contrato administrativo no PNCP |
+| chave | Texto/Número | Informação referente a chave |
+| empenhado | Texto/Número | Informação referente a empenhado |
+| aliquidar | Texto/Número | Informação referente a aliquidar |
+| liquidado | Texto/Número | Informação referente a liquidado |
+| pago | Texto/Número | Informação referente a pago |
+| rpInscrito | Texto/Número | Informação referente a rp inscrito |
+| rpAliquidar | Texto/Número | Informação referente a rp aliquidar |
+| rpLiquidado | Texto/Número | Informação referente a rp liquidado |
+| rpPago | Texto/Número | Informação referente a rp pago |
+| idSistemaOrigem | Texto/Número | Informação referente a id sistema origem |
+| ptres | Texto/Número | Informação referente a ptres |
+| ugOrcamentariaPtres | Texto/Número | Informação referente a ug orcamentaria ptres |
+| totalRegistros | Texto/Número | Total de registros encontrados |
+| totalPaginas | Texto/Número | Total de páginas disponíveis |
+| paginasRestantes | Texto/Número | Número de páginas restantes |
+
+**Exemplo de Retorno:**
+```json
+{
+  "resultado": [
+    {
+      "dataEmissaoEmpenho": "2026-03-27",
+      "ugEmitenteEmpenho": 0,
+      "numeroEmpenho": "string",
+      "cpfCnpjFornecedorEmpenho": "string",
+      "nomeFornecedorEmpenho": "string",
+      "tipoEmpenho": "string",
+      "uasgCompra": 0,
+      "modalidadeCompra": "string",
+      "numeroCompra": "string",
+      "uasgBeneficiaria": 0,
+      "numeroContrato": "string",
+      "numeroControlePncpContrato": "string",
+      "chave": "string",
+      "empenhado": 0,
+      "aliquidar": 0,
+      "liquidado": 0,
+      "pago": 0,
+      "rpInscrito": 0,
+      "rpAliquidar": 0,
+      "rpLiquidado": 0,
+      "rpPago": 0,
+      "idSistemaOrigem": 0,
+      "ptres": "string",
+      "ugOrcamentariaPtres": "string"
+    }
+  ],
+  "totalRegistros": 0,
+  "totalPaginas": 0,
+  "paginasRestantes": 0
+}
+```
+
+<a href="#">⬆️ Voltar ao topo</a>
+
 <div class="bottom-print-bar" style="text-align: right; margin: 20px 0;">
   <button onclick="window.print()" style="background-color: #0056b3; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2);">
     🖨️ Imprimir ou baixar esta página
